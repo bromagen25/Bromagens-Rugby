@@ -411,6 +411,12 @@ https://i.postimg.cc/Dwj461yq/DSC-0645.jpg
 https://i.postimg.cc/Qd4Kmcxg/DSC-0646.jpg
 https://i.postimg.cc/Xqbrq8Q0/DSC-0647.jpg
 https://i.postimg.cc/br9sttBf/DSC-0648.jpg
+https://i.postimg.cc/3rFbT8Jq/20261205-091719.jpg
+https://i.postimg.cc/xj3F2fTF/20261205-091741.jpg
+https://i.postimg.cc/XqL2c8z9/20261205-091749.jpg
+https://i.postimg.cc/1RrYQm5v/20261205-092024.jpg
+https://i.postimg.cc/MKZ3ZCnv/20261205-143647.jpg
+https://i.postimg.cc/J47Y7fsD/20261205-143649.jpg
     ` },
     { name: "Free Agents", photos: `
 https://i.postimg.cc/mDR4F5fy/1-(1).jpg
